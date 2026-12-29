@@ -81,10 +81,10 @@ h1,h2,h3,p{margin:0} h2{text-wrap:balance}
 .ticker b{color:#ff5a4f;font-weight:800;margin:0 10px 0 34px}
 @keyframes slide{to{transform:translateX(-50%)}}
 </style>
-<div class="ticker" aria-label="New for 2027: papers at ICLR 2027 and WACV 2027">
+<div class="ticker" aria-label="New for 2027: papers at ICLR 2027 and WACV 2027. More work in progress.">
   <div aria-hidden="true">
-    <span><b>New</b>ICLR 2027 · Starve the MLP, Feed the Attention <b>New</b>WACV 2027 · TIE: Training-free CLIP Embedding Guidance <b>In stock</b>ICML 2026 · MICCAI 2025</span>
-    <span><b>New</b>ICLR 2027 · Starve the MLP, Feed the Attention <b>New</b>WACV 2027 · TIE: Training-free CLIP Embedding Guidance <b>In stock</b>ICML 2026 · MICCAI 2025</span>
+    <span><b>New</b>ICLR 2027 · Starve the MLP, Feed the Attention <b>New</b>WACV 2027 · TIE: Training-free CLIP Embedding Guidance <b>In stock</b>ICML 2026 · MICCAI 2025 <b>Pre-order</b>More in the works</span>
+    <span><b>New</b>ICLR 2027 · Starve the MLP, Feed the Attention <b>New</b>WACV 2027 · TIE: Training-free CLIP Embedding Guidance <b>In stock</b>ICML 2026 · MICCAI 2025 <b>Pre-order</b>More in the works</span>
   </div>
 </div>
 
@@ -158,7 +158,7 @@ h1,h2,h3,p{margin:0} h2{text-wrap:balance}
 <section id="publications">
   <div class="wrap sec-head">
     <h2>Publications</h2>
-    <span id="count">4 items</span>
+    <span id="count">4 items · 1 in progress</span>
   </div>
   <div class="filters">
     <div class="wrap chips" role="group" aria-label="Filter publications">
@@ -173,6 +173,7 @@ h1,h2,h3,p{margin:0} h2{text-wrap:balance}
       <button class="chip" type="button" aria-pressed="false" data-k="venue" data-v="WACV 2027">WACV 2027</button>
       <button class="chip" type="button" aria-pressed="false" data-k="venue" data-v="ICML 2026">ICML 2026</button>
       <button class="chip" type="button" aria-pressed="false" data-k="venue" data-v="MICCAI 2025">MICCAI 2025</button>
+      <button class="chip" type="button" aria-pressed="false" data-k="venue" data-v="In progress">In progress</button>
     </div>
     <div class="wrap crumbs">
       <ul id="crumbs" aria-label="Active filters"><li>All publications</li></ul>
@@ -181,9 +182,8 @@ h1,h2,h3,p{margin:0} h2{text-wrap:balance}
   </div>
 
 <style>
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 3px;max-width:1240px;margin:0 auto}
-@media (max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 3px;max-width:1240px;margin:0 auto}
+@media (max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 3px}}
 .item{display:flex;flex-direction:column;min-width:0}
 .shot{position:relative;margin:0;aspect-ratio:1;background:linear-gradient(180deg,#dfe3e7,#eceef0);overflow:hidden}
 .shot svg,.shot img{display:block;width:100%;height:100%;object-fit:cover}
@@ -221,6 +221,12 @@ h1,h2,h3,p{margin:0} h2{text-wrap:balance}
 .ship{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:700;color:var(--info)}
 .ship svg{flex:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
 .none{padding:56px 20px;text-align:center;color:var(--muted)}
+.wip .shot{background:#141414}
+.wip .ph{color:#9a9a9a}
+.wip .soon{background:#fff;color:#111}
+.wip .name{font-style:italic}
+.stitch{stroke-dasharray:9 8;animation:stitch 1.4s linear infinite}
+@keyframes stitch{to{stroke-dashoffset:-17}}
 </style>
   <div class="grid" id="grid">
 
@@ -324,6 +330,28 @@ h1,h2,h3,p{margin:0} h2{text-wrap:balance}
         <div class="opt"><button type="button" aria-expanded="false">Options</button><span>Medical Imaging</span></div>
         <ul class="panel" hidden><li>Paper <em>soon</em></li><li>Code <em>soon</em></li><li>BibTeX <em>soon</em></li></ul>
         <p class="ship"><svg viewBox="0 0 24 24"><path d="M2 6.5h12v10H2zM14 9.5h4l3.5 3.5v3.5H14z"/><circle cx="6.5" cy="17.5" r="1.9" fill="#fff"/><circle cx="17.5" cy="17.5" r="1.9" fill="#fff"/></svg>Delivered at MICCAI 2025</p>
+      </div>
+    </article>
+
+    <article class="item wip" data-id="wip" data-role="wip" data-venue="In progress" data-like="Cheer" data-liked="Cheering">
+      <figure class="shot">
+        <svg viewBox="0 0 400 400" role="img" aria-label="A T-shirt sewing pattern drawn in moving stitches with a question mark on it: the next paper, still being made">
+          <path d="M40 84h24M52 72v24M336 84h24M348 72v24M40 312h24M52 300v24M336 312h24M348 300v24" fill="none" stroke="#5a5a5a" stroke-width="2"/>
+          <path class="stitch" d="M132 112L170 92Q200 118 230 92L268 112L322 152L292 188L266 168V312H134V168L108 188L78 152Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+          <text x="200" y="264" text-anchor="middle" fill="#fff" style="font:800 108px var(--display);letter-spacing:0">?</text>
+        </svg>
+        <span class="ph">Sample in production</span>
+        <span class="soon">In progress</span>
+        <button class="like" type="button" aria-pressed="false" aria-label="Cheer for this work in progress"><svg viewBox="0 0 24 24"><path d="M12 20.5S3.5 15.4 3.5 9.3A4.6 4.6 0 0 1 12 6.9a4.6 4.6 0 0 1 8.5 2.4c0 6.1-8.5 11.2-8.5 11.2z"/></svg></button>
+      </figure>
+      <div class="info">
+        <h3 class="name">And More in the Future: Title Pending, Experiments Still Running</h3>
+        <p class="price"><span class="rank">TBD</span><b>Chanyong Yoon</b> and collaborators to be announced</p>
+        <button class="likebtn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 20.5S3.5 15.4 3.5 9.3A4.6 4.6 0 0 1 12 6.9a4.6 4.6 0 0 1 8.5 2.4c0 6.1-8.5 11.2-8.5 11.2z"/></svg><span class="lbl">Cheer</span><span class="n">0</span></button>
+        <p class="tags"><span class="tag blue">In progress</span><span class="tag">PRE-ORDER</span><span class="tag">Venue TBD</span></p>
+        <div class="opt"><button type="button" aria-expanded="false">Options</button><span>Top secret</span></div>
+        <ul class="panel" hidden><li>Paper <em>being written</em></li><li>Code <em>still running</em></li><li>BibTeX <em>not yet</em></li></ul>
+        <p class="ship"><svg viewBox="0 0 24 24"><path d="M2 6.5h12v10H2zM14 9.5h4l3.5 3.5v3.5H14z"/><circle cx="6.5" cy="17.5" r="1.9" fill="#fff"/><circle cx="17.5" cy="17.5" r="1.9" fill="#fff"/></svg>Now in production · ships when ready</p>
       </div>
     </article>
 
@@ -433,10 +461,10 @@ footer .wrap{padding-top:26px;padding-bottom:34px;display:flex;flex-wrap:wrap;ju
   /* Filters */
   var state={role:null,venue:[]}, chips=$$('.chip[data-k]'), items=$$('.item');
   function render(){
-    var shown=0;
+    var shown=0,papers=0;
     items.forEach(function(it){
       var ok=(!state.role||it.dataset.role===state.role)&&(!state.venue.length||state.venue.indexOf(it.dataset.venue)>-1);
-      it.hidden=!ok; if(ok)shown++;
+      it.hidden=!ok; if(ok){shown++; if(it.dataset.role!=='wip')papers++}
     });
     chips.forEach(function(c){
       var on=c.dataset.k==='role'?state.role===c.dataset.v:state.venue.indexOf(c.dataset.v)>-1;
@@ -444,7 +472,7 @@ footer .wrap{padding-top:26px;padding-bottom:34px;display:flex;flex-wrap:wrap;ju
     });
     var active=chips.filter(function(c){return c.getAttribute('aria-pressed')==='true'});
     $('#dot').hidden=!active.length;
-    $('#count').textContent=shown+(shown===1?' item':' items');
+    $('#count').textContent=papers+(papers===1?' item':' items')+(shown>papers?' · 1 in progress':'');
     $('#none').hidden=shown>0;
     var ul=$('#crumbs'); ul.textContent='';
     if(!active.length){var li=document.createElement('li');li.textContent='All publications';ul.appendChild(li)}
@@ -465,7 +493,7 @@ footer .wrap{padding-top:26px;padding-bottom:34px;display:flex;flex-wrap:wrap;ju
 
   /* Likes: kept in this browser only for now */
   var liked=load('cy-liked',{});
-  function paint(it){var on=!!liked[it.dataset.id];$('.like',it).setAttribute('aria-pressed',on);$('.likebtn',it).setAttribute('aria-pressed',on);$('.lbl',it).textContent=on?'Liked':'Like';$('.n',it).textContent=on?1:0}
+  function paint(it){var on=!!liked[it.dataset.id];$('.like',it).setAttribute('aria-pressed',on);$('.likebtn',it).setAttribute('aria-pressed',on);$('.lbl',it).textContent=on?(it.dataset.liked||'Liked'):(it.dataset.like||'Like');$('.n',it).textContent=on?1:0}
   items.forEach(function(it){paint(it);$$('.like,.likebtn',it).forEach(function(b){b.addEventListener('click',function(){liked[it.dataset.id]=!liked[it.dataset.id];save('cy-liked',liked);paint(it)})})});
   var f=$('#follow'); f.setAttribute('aria-pressed',!!load('cy-follow',false));
   f.addEventListener('click',function(){var on=f.getAttribute('aria-pressed')!=='true';f.setAttribute('aria-pressed',on);save('cy-follow',on)});
